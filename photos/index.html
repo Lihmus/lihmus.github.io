@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All our photos | Finchley Fencing</title>
+<meta name="description" content="Fences, gates, decking, balustrades and gardens built by Finchley Fencing in North London, from before to finished.">
+<link rel="canonical" href="https://finchley-gardening.co.uk/photos/">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#7a5a30}a:hover{color:#5c4220}
+.hero-photo{background-color:#1c2520;background-image:url(fence-hero.jpg);background-size:cover;background-position:center}
+.hero-panel{background:rgba(18,24,20,0.5);padding:clamp(24px,4vw,44px);border-radius:6px}
+.hero-panel h1{text-shadow:0 2px 12px rgba(0,0,0,0.65)}
+.hero-panel p{text-shadow:0 1px 2px rgba(0,0,0,0.95),0 2px 10px rgba(0,0,0,0.8)}
+.feat{margin:0;background:#fff;border-radius:6px;overflow:hidden}
+.feat img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 60%;display:block}
+.feat figcaption{padding:14px 16px;font-size:16px}
+@media(max-width:600px){.feat img{aspect-ratio:4/3}}
+.set{margin:0;background:#fff;border-radius:6px;overflow:hidden}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.three>div{position:relative}
+.three img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.set figcaption{padding:14px 16px;font-size:15px;line-height:1.45}
+.set figcaption strong{display:block;font-size:17px}
+@media(max-width:700px){.three{grid-template-columns:1fr 1fr}.three>div:first-child:nth-last-child(3){grid-column:1/-1}.three>div:first-child:nth-last-child(3) img{aspect-ratio:3/2}}
+.gnav{display:flex;flex-wrap:wrap;gap:10px}
+.gnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;box-sizing:border-box;border:1.5px solid #7a5a30;border-radius:4px;color:#1b211d;font-weight:600;font-size:16px;text-decoration:none}
+.gh{margin:24px 0 -8px;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:32px;line-height:1.1;letter-spacing:.02em;scroll-margin-top:90px}
+.ba{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:20px}
+.ba figure{margin:0;background:#fff;border-radius:6px;overflow:hidden}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.two>div{position:relative}
+.ba img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.tag{position:absolute;left:8px;top:8px;padding:3px 10px;border-radius:3px;background:#1c2520;color:#f3f4ef;font-size:14px;font-weight:600;pointer-events:none}
+.tag.aft{background:#ac8656;color:#1b211d}
+.ba figcaption{padding:14px 16px;font-size:15px;line-height:1.45}
+.ba figcaption strong{display:block;font-size:17px}
+#lb{font-family:Inter,system-ui,sans-serif;border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#101512;color:#f3f4ef}
+#lb img{position:absolute;inset:60px 0 72px;width:100%;height:calc(100% - 132px);object-fit:contain}
+#lb p{position:absolute;left:0;right:0;bottom:0;margin:0;padding:12px 90px;min-height:48px;text-align:center;font-size:16px}
+#lb button{position:absolute;z-index:1;min-width:48px;min-height:48px;border:0;border-radius:4px;background:#ac8656;color:#1b211d;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+#lbx{right:12px;top:6px;padding:0 16px}#lbp{left:12px;bottom:12px}#lbn{right:12px;bottom:12px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
+.gal figure{margin:0;background:#fff;border-radius:6px;overflow:hidden}
+.gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.gal figcaption{padding:12px 16px;font-size:15px;line-height:1.45}
+.contact-photo{background-image:linear-gradient(rgba(18,24,20,0.86),rgba(18,24,20,0.86)),url(fence-gates-street.jpg);background-size:cover;background-position:center}
+h1,h2{font-family:'Cormorant Garamond',Georgia,serif!important;text-transform:none!important;letter-spacing:0!important;font-weight:600!important}
+h1{font-size:clamp(42px,6vw,64px)!important;line-height:1.05!important}
+h2{font-size:clamp(32px,4vw,44px)!important;line-height:1.1!important}
+h3{text-transform:none!important;letter-spacing:0!important;font-family:'Barlow',sans-serif!important;font-weight:600!important;font-size:21px!important;line-height:1.25!important}
+section{padding-top:88px!important;padding-bottom:88px!important}
+.brand{font-family:'Cormorant Garamond',Georgia,serif!important;text-transform:none!important;letter-spacing:0.01em!important;font-weight:600!important;font-size:30px!important}
+@media(max-width:600px){#work .gal{grid-template-columns:1fr 1fr;gap:12px}#work .gal figcaption{padding:10px;font-size:14px}}
+</style>
+</head>
+<body style="margin:0;background:#e6e9e1;color:#1b211d;font-family:Barlow,system-ui,sans-serif;font-size:17px;line-height:1.55">
+<header style="background:#1c2520;padding:16px 24px"><div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between"><a href="/" style="color:#f3f4ef;font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:600;text-decoration:none">Finchley Fencing</a><a href="/#work" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;box-sizing:border-box;font-weight:600;font-size:17px;text-decoration:none;border-radius:4px;border:1.5px solid #8a948b;color:#f3f4ef">Back to the website</a></div></header>
+<main id="work" style="max-width:1120px;margin:0 auto;padding:48px 24px 80px;display:flex;flex-direction:column;gap:32px">
+<div><h1 style="margin:0 0 12px">All our photos</h1><p style="margin:0;font-size:18px">76 more photos of our work, from before to finished. Tap one to see it full size.</p></div>
+<div class="gnav"><a href="#fences">Fences</a><a href="#gates">Gates and doors</a><a href="#decking">Decking</a><a href="#balustrades">Balustrades</a><a href="#gardens">Gardens and sheds</a></div>
+<h2 class="gh" id="fences">Fences</h2>
+<div class="gal">
+<figure><a href="p/094.jpg" data-cap="Before: driveway fence flat on the ground"><img src="p/094s.jpg" alt="Before: driveway fence flat on the ground" loading="lazy" width="1100" height="733"></a><figcaption>Before: driveway fence flat on the ground</figcaption></figure>
+<figure><a href="p/093.jpg" data-cap="Before: old lap fence giving way"><img src="p/093s.jpg" alt="Before: old lap fence giving way" loading="lazy" width="1100" height="733"></a><figcaption>Before: old lap fence giving way</figcaption></figure>
+<figure><a href="p/095.jpg" data-cap="During: new posts and first panels in"><img src="p/095s.jpg" alt="During: new posts and first panels in" loading="lazy" width="1100" height="733"></a><figcaption>During: new posts and first panels in</figcaption></figure>
+<figure><a href="p/096.jpg" data-cap="After: new closeboard fence with trellis"><img src="p/096s.jpg" alt="After: new closeboard fence with trellis" loading="lazy" width="1100" height="733"></a><figcaption>After: new closeboard fence with trellis</figcaption></figure>
+<figure><a href="p/003.jpg" data-cap="Slatted fence and matching gates, front view"><img src="p/003s.jpg" alt="Slatted fence and matching gates, front view" loading="lazy" width="1100" height="825"></a><figcaption>Slatted fence and matching gates, front view</figcaption></figure>
+<figure><a href="p/007.jpg" data-cap="Slatted fence along the pavement"><img src="p/007s.jpg" alt="Slatted fence along the pavement" loading="lazy" width="1100" height="733"></a><figcaption>Slatted fence along the pavement</figcaption></figure>
+<figure><a href="p/008.jpg" data-cap="The same slatted fence from the garden side"><img src="p/008s.jpg" alt="The same slatted fence from the garden side" loading="lazy" width="1100" height="825"></a><figcaption>The same slatted fence from the garden side</figcaption></figure>
+<figure><a href="p/004.jpg" data-cap="Fixing the last slats"><img src="p/004s.jpg" alt="Fixing the last slats" loading="lazy" width="1100" height="733"></a><figcaption>Fixing the last slats</figcaption></figure>
+<figure><a href="p/016.jpg" data-cap="Making the gate frame on site"><img src="p/016s.jpg" alt="Making the gate frame on site" loading="lazy" width="825" height="1100" style="object-position:center 60%"></a><figcaption>Making the gate frame on site</figcaption></figure>
+<figure><a href="p/015.jpg" data-cap="New closeboard fence and gate"><img src="p/015s.jpg" alt="New closeboard fence and gate" loading="lazy" width="1100" height="689"></a><figcaption>New closeboard fence and gate</figcaption></figure>
+<figure><a href="p/098.jpg" data-cap="Garden cleared, new fence both sides"><img src="p/098s.jpg" alt="Garden cleared, new fence both sides" loading="lazy" width="1100" height="825"></a><figcaption>Garden cleared, new fence both sides</figcaption></figure>
+<figure><a href="p/032.jpg" data-cap="New fence around a garden ready to plant"><img src="p/032s.jpg" alt="New fence around a garden ready to plant" loading="lazy" width="825" height="1100" style="object-position:center 60%"></a><figcaption>New fence around a garden ready to plant</figcaption></figure>
+</div>
+<h2 class="gh" id="gates">Gates and doors</h2>
+<div class="gal">
+<figure><a href="p/011.jpg" data-cap="Slatted gate panel, made to measure"><img src="p/011s.jpg" alt="Slatted gate panel, made to measure" loading="lazy" width="825" height="1100" style="object-position:center 60%"></a><figcaption>Slatted gate panel, made to measure</figcaption></figure>
+<figure><a href="p/009.jpg" data-cap="Slatted gate with braces"><img src="p/009s.jpg" alt="Slatted gate with braces" loading="lazy" width="900" height="900"></a><figcaption>Slatted gate with braces</figcaption></figure>
+<figure><a href="p/110.jpg" data-cap="Before: old side door from the inside"><img src="p/110s.jpg" alt="Before: old side door from the inside" loading="lazy" width="1100" height="733"></a><figcaption>Before: old side door from the inside</figcaption></figure>
+<figure><a href="p/109.jpg" data-cap="Trimming the new door frame"><img src="p/109s.jpg" alt="Trimming the new door frame" loading="lazy" width="1100" height="733"></a><figcaption>Trimming the new door frame</figcaption></figure>
+<figure><a href="p/108.jpg" data-cap="New timber door hung"><img src="p/108s.jpg" alt="New timber door hung" loading="lazy" width="1100" height="733"></a><figcaption>New timber door hung</figcaption></figure>
+<figure><a href="p/111.jpg" data-cap="New door open, before staining"><img src="p/111s.jpg" alt="New door open, before staining" loading="lazy" width="1100" height="733"></a><figcaption>New door open, before staining</figcaption></figure>
+<figure><a href="p/116.jpg" data-cap="New door from the inside, before staining"><img src="p/116s.jpg" alt="New door from the inside, before staining" loading="lazy" width="1100" height="733"></a><figcaption>New door from the inside, before staining</figcaption></figure>
+<figure><a href="p/113.jpg" data-cap="The same door stained"><img src="p/113s.jpg" alt="The same door stained" loading="lazy" width="1100" height="733"></a><figcaption>The same door stained</figcaption></figure>
+<figure><a href="p/112.jpg" data-cap="Handle and lock fitted"><img src="p/112s.jpg" alt="Handle and lock fitted" loading="lazy" width="1100" height="733"></a><figcaption>Handle and lock fitted</figcaption></figure>
+<figure><a href="p/114.jpg" data-cap="Close-up of the stained boards"><img src="p/114s.jpg" alt="Close-up of the stained boards" loading="lazy" width="1100" height="733"></a><figcaption>Close-up of the stained boards</figcaption></figure>
+<figure><a href="p/117.jpg" data-cap="Lock and frame detail"><img src="p/117s.jpg" alt="Lock and frame detail" loading="lazy" width="1100" height="733"></a><figcaption>Lock and frame detail</figcaption></figure>
+<figure><a href="p/101.jpg" data-cap="New timber side door"><img src="p/101s.jpg" alt="New timber side door" loading="lazy" width="1100" height="733"></a><figcaption>New timber side door</figcaption></figure>
+<figure><a href="p/102.jpg" data-cap="Side door from the inside"><img src="p/102s.jpg" alt="Side door from the inside" loading="lazy" width="1100" height="733"></a><figcaption>Side door from the inside</figcaption></figure>
+<figure><a href="p/103.jpg" data-cap="Braces and strap hinges"><img src="p/103s.jpg" alt="Braces and strap hinges" loading="lazy" width="1100" height="733"></a><figcaption>Braces and strap hinges</figcaption></figure>
+<figure><a href="p/104.jpg" data-cap="Handle before staining"><img src="p/104s.jpg" alt="Handle before staining" loading="lazy" width="1100" height="733"></a><figcaption>Handle before staining</figcaption></figure>
+<figure><a href="p/107.jpg" data-cap="Handle after staining"><img src="p/107s.jpg" alt="Handle after staining" loading="lazy" width="1100" height="733"></a><figcaption>Handle after staining</figcaption></figure>
+<figure><a href="p/069.jpg" data-cap="Door primed and ready"><img src="p/069s.jpg" alt="Door primed and ready" loading="lazy" width="1100" height="733"></a><figcaption>Door primed and ready</figcaption></figure>
+<figure><a href="p/070.jpg" data-cap="First coat of stain"><img src="p/070s.jpg" alt="First coat of stain" loading="lazy" width="1100" height="733"></a><figcaption>First coat of stain</figcaption></figure>
+<figure><a href="p/072.jpg" data-cap="Staining the outside face"><img src="p/072s.jpg" alt="Staining the outside face" loading="lazy" width="1100" height="733"></a><figcaption>Staining the outside face</figcaption></figure>
+<figure><a href="p/073.jpg" data-cap="Finished face, drying"><img src="p/073s.jpg" alt="Finished face, drying" loading="lazy" width="1100" height="733"></a><figcaption>Finished face, drying</figcaption></figure>
+<figure><a href="p/071.jpg" data-cap="Finished back with braces"><img src="p/071s.jpg" alt="Finished back with braces" loading="lazy" width="1100" height="733"></a><figcaption>Finished back with braces</figcaption></figure>
+<figure><a href="p/099.jpg" data-cap="Timber panel stained and ready to fit"><img src="p/099s.jpg" alt="Timber panel stained and ready to fit" loading="lazy" width="1100" height="733"></a><figcaption>Timber panel stained and ready to fit</figcaption></figure>
+<figure><a href="p/065.jpg" data-cap="Garden gate with a sleeper edge"><img src="p/065s.jpg" alt="Garden gate with a sleeper edge" loading="lazy" width="1100" height="733"></a><figcaption>Garden gate with a sleeper edge</figcaption></figure>
+</div>
+<h2 class="gh" id="decking">Decking</h2>
+<div class="gal">
+<figure><a href="p/056.jpg" data-cap="Joists fixed with metal hangers"><img src="p/056s.jpg" alt="Joists fixed with metal hangers" loading="lazy" width="1100" height="733"></a><figcaption>Joists fixed with metal hangers</figcaption></figure>
+<figure><a href="p/054.jpg" data-cap="Building the deck frame"><img src="p/054s.jpg" alt="Building the deck frame" loading="lazy" width="1100" height="733"></a><figcaption>Building the deck frame</figcaption></figure>
+<figure><a href="p/053.jpg" data-cap="Deck frame going in"><img src="p/053s.jpg" alt="Deck frame going in" loading="lazy" width="600" height="640"></a><figcaption>Deck frame going in</figcaption></figure>
+<figure><a href="p/058.jpg" data-cap="Marking the boards to length"><img src="p/058s.jpg" alt="Marking the boards to length" loading="lazy" width="936" height="412"></a><figcaption>Marking the boards to length</figcaption></figure>
+<figure><a href="p/060.jpg" data-cap="Boards going down"><img src="p/060s.jpg" alt="Boards going down" loading="lazy" width="1100" height="733"></a><figcaption>Boards going down</figcaption></figure>
+<figure><a href="p/061.jpg" data-cap="Finished garden deck"><img src="p/061s.jpg" alt="Finished garden deck" loading="lazy" width="1100" height="733"></a><figcaption>Finished garden deck</figcaption></figure>
+<figure><a href="p/049.jpg" data-cap="Finished deck with table and chairs"><img src="p/049s.jpg" alt="Finished deck with table and chairs" loading="lazy" width="1100" height="733"></a><figcaption>Finished deck with table and chairs</figcaption></figure>
+<figure><a href="p/052.jpg" data-cap="View from the deck to the new lawn and fence"><img src="p/052s.jpg" alt="View from the deck to the new lawn and fence" loading="lazy" width="1100" height="733"></a><figcaption>View from the deck to the new lawn and fence</figcaption></figure>
+<figure><a href="p/051.jpg" data-cap="New fence behind the barbecue"><img src="p/051s.jpg" alt="New fence behind the barbecue" loading="lazy" width="1100" height="733"></a><figcaption>New fence behind the barbecue</figcaption></figure>
+<figure><a href="p/077.jpg" data-cap="Side deck along the house"><img src="p/077s.jpg" alt="Side deck along the house" loading="lazy" width="1100" height="825"></a><figcaption>Side deck along the house</figcaption></figure>
+</div>
+<h2 class="gh" id="balustrades">Balustrades</h2>
+<div class="gal">
+<figure><a href="p/038.jpg" data-cap="Before: raised patio with no railing"><img src="p/038s.jpg" alt="Before: raised patio with no railing" loading="lazy" width="480" height="410"></a><figcaption>Before: raised patio with no railing</figcaption></figure>
+<figure><a href="p/037.jpg" data-cap="Tools out, first section up"><img src="p/037s.jpg" alt="Tools out, first section up" loading="lazy" width="480" height="640" style="object-position:center 60%"></a><figcaption>Tools out, first section up</figcaption></figure>
+<figure><a href="p/036.jpg" data-cap="Laying out the balustrade"><img src="p/036s.jpg" alt="Laying out the balustrade" loading="lazy" width="480" height="640" style="object-position:center 60%"></a><figcaption>Laying out the balustrade</figcaption></figure>
+<figure><a href="p/044.jpg" data-cap="Finished balustrade with steps"><img src="p/044s.jpg" alt="Finished balustrade with steps" loading="lazy" width="1100" height="825"></a><figcaption>Finished balustrade with steps</figcaption></figure>
+</div>
+<h2 class="gh" id="gardens">Gardens and sheds</h2>
+<div class="gal">
+<figure><a href="p/079.jpg" data-cap="Before: overgrown garden"><img src="p/079s.jpg" alt="Before: overgrown garden" loading="lazy" width="1100" height="733"></a><figcaption>Before: overgrown garden</figcaption></figure>
+<figure><a href="p/081.jpg" data-cap="Before: the old fence and path"><img src="p/081s.jpg" alt="Before: the old fence and path" loading="lazy" width="1100" height="619"></a><figcaption>Before: the old fence and path</figcaption></figure>
+<figure><a href="p/078.jpg" data-cap="Clearing the garden"><img src="p/078s.jpg" alt="Clearing the garden" loading="lazy" width="1100" height="733"></a><figcaption>Clearing the garden</figcaption></figure>
+<figure><a href="p/080.jpg" data-cap="Materials ready to start"><img src="p/080s.jpg" alt="Materials ready to start" loading="lazy" width="1100" height="733"></a><figcaption>Materials ready to start</figcaption></figure>
+<figure><a href="p/084.jpg" data-cap="Levelling the shed base"><img src="p/084s.jpg" alt="Levelling the shed base" loading="lazy" width="1100" height="479"></a><figcaption>Levelling the shed base</figcaption></figure>
+<figure><a href="p/085.jpg" data-cap="Shed going up"><img src="p/085s.jpg" alt="Shed going up" loading="lazy" width="825" height="1100" style="object-position:center 60%"></a><figcaption>Shed going up</figcaption></figure>
+<figure><a href="p/086.jpg" data-cap="New fence and shed, ground turned over"><img src="p/086s.jpg" alt="New fence and shed, ground turned over" loading="lazy" width="1100" height="825"></a><figcaption>New fence and shed, ground turned over</figcaption></figure>
+<figure><a href="p/088.jpg" data-cap="Levelling the ground"><img src="p/088s.jpg" alt="Levelling the ground" loading="lazy" width="1100" height="825"></a><figcaption>Levelling the ground</figcaption></figure>
+<figure><a href="p/089.jpg" data-cap="First strip of turf down"><img src="p/089s.jpg" alt="First strip of turf down" loading="lazy" width="1100" height="825"></a><figcaption>First strip of turf down</figcaption></figure>
+<figure><a href="p/090.jpg" data-cap="Laying the turf"><img src="p/090s.jpg" alt="Laying the turf" loading="lazy" width="1100" height="825"></a><figcaption>Laying the turf</figcaption></figure>
+<figure><a href="p/092.jpg" data-cap="New lawn, first watering"><img src="p/092s.jpg" alt="New lawn, first watering" loading="lazy" width="825" height="1100" style="object-position:center 60%"></a><figcaption>New lawn, first watering</figcaption></figure>
+<figure><a href="p/019.jpg" data-cap="Before: garden taken over by weeds"><img src="p/019s.jpg" alt="Before: garden taken over by weeds" loading="lazy" width="1100" height="825"></a><figcaption>Before: garden taken over by weeds</figcaption></figure>
+<figure><a href="p/018.jpg" data-cap="Before: starting to dig"><img src="p/018s.jpg" alt="Before: starting to dig" loading="lazy" width="1100" height="825"></a><figcaption>Before: starting to dig</figcaption></figure>
+<figure><a href="p/020.jpg" data-cap="Building sleeper beds on a slope"><img src="p/020s.jpg" alt="Building sleeper beds on a slope" loading="lazy" width="1100" height="825"></a><figcaption>Building sleeper beds on a slope</figcaption></figure>
+<figure><a href="p/021.jpg" data-cap="Levelling the terraces"><img src="p/021s.jpg" alt="Levelling the terraces" loading="lazy" width="1100" height="825"></a><figcaption>Levelling the terraces</figcaption></figure>
+<figure><a href="p/022.jpg" data-cap="Moving the topsoil"><img src="p/022s.jpg" alt="Moving the topsoil" loading="lazy" width="1100" height="825"></a><figcaption>Moving the topsoil</figcaption></figure>
+<figure><a href="p/023.jpg" data-cap="Sleeper terraces ready for turf"><img src="p/023s.jpg" alt="Sleeper terraces ready for turf" loading="lazy" width="1100" height="825"></a><figcaption>Sleeper terraces ready for turf</figcaption></figure>
+<figure><a href="p/024.jpg" data-cap="Finished terraces with new turf"><img src="p/024s.jpg" alt="Finished terraces with new turf" loading="lazy" width="1100" height="825"></a><figcaption>Finished terraces with new turf</figcaption></figure>
+<figure><a href="p/025.jpg" data-cap="Gravel path and planting"><img src="p/025s.jpg" alt="Gravel path and planting" loading="lazy" width="1100" height="825"></a><figcaption>Gravel path and planting</figcaption></figure>
+<figure><a href="p/027.jpg" data-cap="Gravel, bark and sleeper beds"><img src="p/027s.jpg" alt="Gravel, bark and sleeper beds" loading="lazy" width="1100" height="825"></a><figcaption>Gravel, bark and sleeper beds</figcaption></figure>
+<figure><a href="p/028.jpg" data-cap="Patio with a gravel border"><img src="p/028s.jpg" alt="Patio with a gravel border" loading="lazy" width="1100" height="825"></a><figcaption>Patio with a gravel border</figcaption></figure>
+<figure><a href="p/026.jpg" data-cap="New lawn beside the patio"><img src="p/026s.jpg" alt="New lawn beside the patio" loading="lazy" width="1100" height="825"></a><figcaption>New lawn beside the patio</figcaption></figure>
+<figure><a href="p/029.jpg" data-cap="Lawn and gravel border"><img src="p/029s.jpg" alt="Lawn and gravel border" loading="lazy" width="1100" height="825"></a><figcaption>Lawn and gravel border</figcaption></figure>
+<figure><a href="p/030.jpg" data-cap="New lawn from the patio"><img src="p/030s.jpg" alt="New lawn from the patio" loading="lazy" width="1100" height="825"></a><figcaption>New lawn from the patio</figcaption></figure>
+<figure><a href="p/031.jpg" data-cap="Finished garden"><img src="p/031s.jpg" alt="Finished garden" loading="lazy" width="1100" height="825"></a><figcaption>Finished garden</figcaption></figure>
+<figure><a href="p/066.jpg" data-cap="Before: loose block edging"><img src="p/066s.jpg" alt="Before: loose block edging" loading="lazy" width="1100" height="733"></a><figcaption>Before: loose block edging</figcaption></figure>
+<figure><a href="p/067.jpg" data-cap="After: new sleeper edging"><img src="p/067s.jpg" alt="After: new sleeper edging" loading="lazy" width="1100" height="733"></a><figcaption>After: new sleeper edging</figcaption></figure>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:16px"><a href="tel:07866677419" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;box-sizing:border-box;font-weight:600;font-size:17px;text-decoration:none;border-radius:4px;background:#ac8656;color:#1b211d">Call 07866 677 419</a><a href="mailto:info@finchleyfencing.co.uk?subject=Free%20quote%20request" style="display:inline-flex;align-items:center;min-height:48px;padding:0 24px;box-sizing:border-box;font-weight:600;font-size:17px;text-decoration:none;border-radius:4px;border:1.5px solid #7a5a30;color:#1b211d">Email us</a></div>
+</main>
+<dialog id="lb" aria-label="Photo"><button id="lbx" type="button">Close</button><img alt=""><p></p><button id="lbp" type="button" aria-label="Previous photo">&#8592;</button><button id="lbn" type="button" aria-label="Next photo">&#8594;</button></dialog>
+<script>(function(){var d=document.getElementById('lb');if(!d.showModal)return;var a=[].slice.call(document.querySelectorAll('#work a[data-cap]')),i=0,m=d.querySelector('img'),p=d.querySelector('p');function s(n){i=(n+a.length)%a.length;m.src=a[i].href;m.alt=p.textContent=a[i].dataset.cap}a.forEach(function(e,n){e.addEventListener('click',function(v){v.preventDefault();s(n);d.showModal()})});document.getElementById('lbx').onclick=function(){d.close()};document.getElementById('lbp').onclick=function(){s(i-1)};document.getElementById('lbn').onclick=function(){s(i+1)};d.addEventListener('keydown',function(e){if(e.key=='ArrowLeft')s(i-1);if(e.key=='ArrowRight')s(i+1)})})()</script>
+</body>
+</html>
