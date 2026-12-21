@@ -19,6 +19,23 @@ a{color:#7a5a30}a:hover{color:#5c4220}
 .hero-panel{background:rgba(18,24,20,0.5);padding:clamp(24px,4vw,44px);border-radius:6px}
 .hero-panel h1{text-shadow:0 2px 12px rgba(0,0,0,0.65)}
 .hero-panel p{text-shadow:0 1px 2px rgba(0,0,0,0.95),0 2px 10px rgba(0,0,0,0.8)}
+.gnav{display:flex;flex-wrap:wrap;gap:10px}
+.gnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;box-sizing:border-box;border:1.5px solid #7a5a30;border-radius:4px;color:#1b211d;font-weight:600;font-size:16px;text-decoration:none}
+.gh{margin:24px 0 -8px;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:32px;line-height:1.1;letter-spacing:.02em;scroll-margin-top:90px}
+.ba{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:20px}
+.ba figure{margin:0;background:#fff;border-radius:6px;overflow:hidden}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.two>div{position:relative}
+.ba img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;display:block}
+.tag{position:absolute;left:8px;top:8px;padding:3px 10px;border-radius:3px;background:#1c2520;color:#f3f4ef;font-size:14px;font-weight:600;pointer-events:none}
+.tag.aft{background:#ac8656;color:#1b211d}
+.ba figcaption{padding:14px 16px;font-size:15px;line-height:1.45}
+.ba figcaption strong{display:block;font-size:17px}
+#lb{font-family:Inter,system-ui,sans-serif;border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#101512;color:#f3f4ef}
+#lb img{position:absolute;inset:60px 0 72px;width:100%;height:calc(100% - 132px);object-fit:contain}
+#lb p{position:absolute;left:0;right:0;bottom:0;margin:0;padding:12px 90px;min-height:48px;text-align:center;font-size:16px}
+#lb button{position:absolute;z-index:1;min-width:48px;min-height:48px;border:0;border-radius:4px;background:#ac8656;color:#1b211d;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer}
+#lbx{right:12px;top:6px;padding:0 16px}#lbp{left:12px;bottom:12px}#lbn{right:12px;bottom:12px}
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}
 .gal figure{margin:0;background:#fff;border-radius:6px;overflow:hidden}
 .gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
@@ -30,6 +47,7 @@ h2{font-size:clamp(32px,4vw,44px)!important;line-height:1.1!important}
 h3{text-transform:none!important;letter-spacing:0!important;font-family:'Barlow',sans-serif!important;font-weight:600!important;font-size:21px!important;line-height:1.25!important}
 section{padding-top:88px!important;padding-bottom:88px!important}
 .brand{font-family:'Cormorant Garamond',Georgia,serif!important;text-transform:none!important;letter-spacing:0.01em!important;font-weight:600!important;font-size:30px!important}
+@media(max-width:600px){#work .gal{grid-template-columns:1fr 1fr;gap:12px}#work .gal figcaption{padding:10px;font-size:14px}}
 </style>
 <script type="application/ld+json">
 {
@@ -647,43 +665,51 @@ section{padding-top:88px!important;padding-bottom:88px!important}
 <div style="max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
 <div style="display:flex;flex-direction:column;gap:12px;max-width:680px">
 <h2 style="margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(34px,4.5vw,48px);line-height:1.05;letter-spacing:0.01em;text-wrap:balance">Our recent work</h2>
-<p style="margin:0;font-size:18px">Fences, decking, gates and balustrades we have built and fitted, from before to finished. Tap a photo to see it full size.</p>
+<p style="margin:0;font-size:18px">Fences, gates, decking and balustrades we have built and fitted. Tap a photo to see it full size.</p>
+</div>
+<div class="gnav"><a href="#fences">Fences and gates</a><a href="#decking">Decking</a><a href="#balustrades">Balustrades</a></div>
+<h3 class="gh" id="fences">Fences and gates</h3>
+<div class="ba">
+<figure><div class="two"><div><a href="g/driveway-before.jpg" data-cap="Before: old lap fence, collapsed and overgrown"><img src="g/driveway-before-s.jpg" alt="Before: old lap fence, collapsed and overgrown" loading="lazy" width="1400" height="1050"></a><span class="tag">Before</span></div><div><a href="g/driveway-after.jpg" data-cap="After: new closeboard fence with trellis"><img src="g/driveway-after-s.jpg" alt="After: new closeboard fence with trellis" loading="lazy" width="1400" height="1050"></a><span class="tag aft">After</span></div></div><figcaption><strong>Driveway fence</strong>The old fence had collapsed under ivy. New closeboard panels with trellis on top.</figcaption></figure>
+<figure><div class="two"><div><a href="g/garden-during.jpg" data-cap="During: cutting gravel boards on site"><img src="g/garden-during-s.jpg" alt="During: cutting gravel boards on site" loading="lazy" width="1400" height="1050"></a><span class="tag">During</span></div><div><a href="g/garden-after.jpg" data-cap="After: new fence, shed and lawn"><img src="g/garden-after-s.jpg" alt="After: new fence, shed and lawn" loading="lazy" width="1400" height="1050"></a><span class="tag aft">After</span></div></div><figcaption><strong>Whole garden</strong>New lap-panel fence on concrete posts, a new shed and fresh lawn.</figcaption></figure>
 </div>
 <div class="gal">
-<figure><a href="work-13.jpg"><img src="work-13.jpg" alt="Finished decking running down to the summer house" loading="lazy" width="1600" height="1200"></a><figcaption>Finished decking running down to the summer house</figcaption></figure>
-<figure><a href="work-14.jpg"><img src="work-14.jpg" alt="On the new deck, finishing the boards" loading="lazy" width="1600" height="1200"></a><figcaption>On the new deck, finishing the boards</figcaption></figure>
-<figure><a href="work-01.jpg"><img src="work-01.jpg" alt="Old rotten decking, before we started" loading="lazy" width="1200" height="1600" style="object-position:center 30%"></a><figcaption>Old rotten decking, before we started</figcaption></figure>
-<figure><a href="work-03.jpg"><img src="work-03.jpg" alt="Laying the new deck boards" loading="lazy" width="1600" height="1200"></a><figcaption>Laying the new deck boards</figcaption></figure>
-<figure><a href="work-04.jpg"><img src="work-04.jpg" alt="Fitting the new deck around the planters" loading="lazy" width="1600" height="1200"></a><figcaption>Fitting the new deck around the planters</figcaption></figure>
-<figure><a href="work-05.jpg"><img src="work-05.jpg" alt="New decking with a lap-panel fence and trellis" loading="lazy" width="1200" height="1600" style="object-position:center 30%"></a><figcaption>New decking with a lap-panel fence and trellis</figcaption></figure>
-<figure><a href="work-16.jpg"><img src="work-16.jpg" alt="New decking in front of the summer house" loading="lazy" width="1600" height="1200"></a><figcaption>New decking in front of the summer house</figcaption></figure>
-<figure><a href="work-17.jpg"><img src="work-17.jpg" alt="New deck alongside a lap-panel fence with trellis" loading="lazy" width="1600" height="1200"></a><figcaption>New deck alongside a lap-panel fence with trellis</figcaption></figure>
-<figure><a href="work-18.jpg"><img src="work-18.jpg" alt="Levelling the concrete base for a new shed" loading="lazy" width="1600" height="1200"></a><figcaption>Levelling the concrete base for a new shed</figcaption></figure>
-<figure><a href="work-19.jpg"><img src="work-19.jpg" alt="Building the shed roof frame" loading="lazy" width="1600" height="1200"></a><figcaption>Building the shed roof frame</figcaption></figure>
-<figure><a href="work-20.jpg"><img src="work-20.jpg" alt="Finished garden with new fence, shed and lawn" loading="lazy" width="1600" height="1200"></a><figcaption>Finished garden with new fence, shed and lawn</figcaption></figure>
-<figure><a href="work-23.jpg"><img src="work-23.jpg" alt="Long run of new lap-panel fencing" loading="lazy" width="1600" height="1200"></a><figcaption>Long run of new lap-panel fencing</figcaption></figure>
-<figure><a href="work-24.jpg"><img src="work-24.jpg" alt="Cutting gravel boards on site" loading="lazy" width="1600" height="1200"></a><figcaption>Cutting gravel boards on site</figcaption></figure>
-<figure><a href="work-25.jpg"><img src="work-25.jpg" alt="Fitting the balustrade, mid-build" loading="lazy" width="1200" height="1600" style="object-position:center 30%"></a><figcaption>Fitting the balustrade, mid-build</figcaption></figure>
-<figure><a href="work-09.jpg"><img src="work-09.jpg" alt="Timber balustrade around a raised patio" loading="lazy" width="1600" height="1200"></a><figcaption>Timber balustrade around a raised patio</figcaption></figure>
-<figure><a href="work-10.jpg"><img src="work-10.jpg" alt="Balustrade and patio, finished" loading="lazy" width="1600" height="1200"></a><figcaption>Balustrade and patio, finished</figcaption></figure>
-<figure><a href="work-11.jpg"><img src="work-11.jpg" alt="On site, tools set out for the balustrade" loading="lazy" width="1200" height="1600" style="object-position:center 30%"></a><figcaption>On site, tools set out for the balustrade</figcaption></figure>
-<figure><a href="work-26.jpg"><img src="work-26.jpg" alt="Side-return deck frame going in" loading="lazy" width="1200" height="1600" style="object-position:center 30%"></a><figcaption>Side-return deck frame going in</figcaption></figure>
-<figure><a href="work-27.jpg"><img src="work-27.jpg" alt="Finished side-return deck" loading="lazy" width="1600" height="1200"></a><figcaption>Finished side-return deck</figcaption></figure>
-<figure><a href="work-28.jpg"><img src="work-28.jpg" alt="Side deck lit up at night" loading="lazy" width="1600" height="1600"></a><figcaption>Side deck lit up at night</figcaption></figure>
-<figure><a href="work-29.jpg"><img src="work-29.jpg" alt="Overgrown old fence, before" loading="lazy" width="1600" height="1200"></a><figcaption>Overgrown old fence, before</figcaption></figure>
-<figure><a href="work-30.jpg"><img src="work-30.jpg" alt="Tall closeboard fence with trellis along a driveway" loading="lazy" width="1600" height="1200"></a><figcaption>Tall closeboard fence with trellis along a driveway</figcaption></figure>
-<figure><a href="work-31.jpg"><img src="work-31.jpg" alt="Featheredge fence along a pavement" loading="lazy" width="1600" height="1200"></a><figcaption>Featheredge fence along a pavement</figcaption></figure>
-<figure><a href="work-32.jpg"><img src="work-32.jpg" alt="Horizontal slatted fence" loading="lazy" width="1600" height="1200"></a><figcaption>Horizontal slatted fence</figcaption></figure>
-<figure><a href="work-12.jpg"><img src="work-12.jpg" alt="Pair of boarded driveway gates" loading="lazy" width="1600" height="1200"></a><figcaption>Pair of boarded driveway gates</figcaption></figure>
-<figure><a href="work-02.jpg"><img src="work-02.jpg" alt="Tired old fence and decking, before" loading="lazy" width="1200" height="1600" style="object-position:center 30%"></a><figcaption>Tired old fence and decking, before</figcaption></figure>
-<figure><a href="work-06.jpg"><img src="work-06.jpg" alt="New deck corner with a raised planter" loading="lazy" width="1600" height="1200"></a><figcaption>New deck corner with a raised planter</figcaption></figure>
-<figure><a href="work-07.jpg"><img src="work-07.jpg" alt="Built-in timber planter on the new deck" loading="lazy" width="1600" height="1200"></a><figcaption>Built-in timber planter on the new deck</figcaption></figure>
-<figure><a href="fence-gates-street.jpg"><img src="fence-gates-street.jpg" alt="Horizontal slatted front fence with matching gates" loading="lazy" width="1600" height="1200"></a><figcaption>Horizontal slatted front fence with matching gates</figcaption></figure>
-<figure><a href="driveway-gates.jpg"><img src="driveway-gates.jpg" alt="Pair of boarded driveway gates, hung on new posts" loading="lazy" width="1600" height="1200"></a><figcaption>Pair of closeboard driveway gates, hung on new posts</figcaption></figure>
-<figure><a href="gates-street.jpg"><img src="gates-street.jpg" alt="Slatted gate and matching doors beside a closeboard fence" loading="lazy" width="1600" height="1200"></a><figcaption>Slatted gate and matching doors beside a closeboard fence</figcaption></figure>
-<figure><a href="fitting-garden.jpg"><img src="fitting-garden.jpg" alt="Horizontal slatted garden fence above a brick edge" loading="lazy" width="1600" height="1200"></a><figcaption>Horizontal slatted garden fence above a brick edge</figcaption></figure>
-<figure><a href="gate-finished.jpg"><img src="gate-finished.jpg" alt="Slatted gate with a Z-brace frame, made to measure" loading="lazy" width="1600" height="1200"></a><figcaption>Slatted gate with a Z-brace frame, made to measure</figcaption></figure>
-<figure><a href="gate-frame.jpg"><img src="gate-frame.jpg" alt="Gate frame ready for boarding" loading="lazy" width="1600" height="1200"></a><figcaption>Gate frame ready for boarding</figcaption></figure>
+<figure><a href="g/fence-slatted-street.jpg" data-cap="Horizontal slatted fence, stepped up the hill"><img src="g/fence-slatted-street-s.jpg" alt="Horizontal slatted fence, stepped up the hill" loading="lazy" width="1400" height="1050"></a><figcaption>Horizontal slatted fence, stepped up the hill</figcaption></figure>
+<figure><a href="g/fence-slatted-end.jpg" data-cap="Horizontal slatted fence with a capped top"><img src="g/fence-slatted-end-s.jpg" alt="Horizontal slatted fence with a capped top" loading="lazy" width="1400" height="1050"></a><figcaption>Horizontal slatted fence with a capped top</figcaption></figure>
+<figure><a href="g/fence-slatted-garden.jpg" data-cap="Slatted garden fence above a brick edge"><img src="g/fence-slatted-garden-s.jpg" alt="Slatted garden fence above a brick edge" loading="lazy" width="1400" height="1050"></a><figcaption>Slatted garden fence above a brick edge</figcaption></figure>
+<figure><a href="g/fence-featheredge.jpg" data-cap="Featheredge fence along a path"><img src="g/fence-featheredge-s.jpg" alt="Featheredge fence along a path" loading="lazy" width="1400" height="1050"></a><figcaption>Featheredge fence along a path</figcaption></figure>
+<figure><a href="g/fence-lap-long.jpg" data-cap="Long run of lap panels on concrete posts"><img src="g/fence-lap-long-s.jpg" alt="Long run of lap panels on concrete posts" loading="lazy" width="1400" height="1050"></a><figcaption>Long run of lap panels on concrete posts</figcaption></figure>
+<figure><a href="g/fence-lap-trellis.jpg" data-cap="Lap-panel fence with trellis beside a new deck"><img src="g/fence-lap-trellis-s.jpg" alt="Lap-panel fence with trellis beside a new deck" loading="lazy" width="1400" height="1050"></a><figcaption>Lap-panel fence with trellis beside a new deck</figcaption></figure>
+<figure><a href="g/gate-slatted.jpg" data-cap="Slatted gates to match the fence"><img src="g/gate-slatted-s.jpg" alt="Slatted gates to match the fence" loading="lazy" width="1400" height="1050"></a><figcaption>Slatted gates to match the fence</figcaption></figure>
+<figure><a href="g/gate-driveway.jpg" data-cap="Pair of driveway gates on new posts"><img src="g/gate-driveway-s.jpg" alt="Pair of driveway gates on new posts" loading="lazy" width="1400" height="1050"></a><figcaption>Pair of driveway gates on new posts</figcaption></figure>
+<figure><a href="g/gate-boarded.jpg" data-cap="Boarded double gates"><img src="g/gate-boarded-s.jpg" alt="Boarded double gates" loading="lazy" width="1400" height="1050"></a><figcaption>Boarded double gates</figcaption></figure>
+</div>
+<h3 class="gh" id="decking">Decking</h3>
+<div class="ba">
+<figure><div class="two"><div><a href="g/deck-before.jpg" data-cap="Before: rotten deck and broken fence"><img src="g/deck-before-s.jpg" alt="Before: rotten deck and broken fence" loading="lazy" width="1400" height="1050"></a><span class="tag">Before</span></div><div><a href="g/deck-after.jpg" data-cap="After: new two-level deck and fence"><img src="g/deck-after-s.jpg" alt="After: new two-level deck and fence" loading="lazy" width="1400" height="1050"></a><span class="tag aft">After</span></div></div><figcaption><strong>Fence and deck together</strong>Rotten boards and a broken fence out. New fence, trellis and two-level deck in.</figcaption></figure>
+<figure><div class="two"><div><a href="g/summerhouse-before.jpg" data-cap="Before: old fence and slippery deck"><img src="g/summerhouse-before-s.jpg" alt="Before: old fence and slippery deck" loading="lazy" width="1400" height="1050"></a><span class="tag">Before</span></div><div><a href="g/summerhouse-after.jpg" data-cap="After: new fence and deck to the summer house"><img src="g/summerhouse-after-s.jpg" alt="After: new fence and deck to the summer house" loading="lazy" width="1400" height="1050"></a><span class="tag aft">After</span></div></div><figcaption><strong>The same garden, looking down</strong>New fence down one side and new decking right to the summer house.</figcaption></figure>
+<figure><div class="two"><div><a href="g/steps-before.jpg" data-cap="Before: overgrown garden and old deck"><img src="g/steps-before-s.jpg" alt="Before: overgrown garden and old deck" loading="lazy" width="1050" height="1400" style="object-position:center 60%"></a><span class="tag">Before</span></div><div><a href="g/steps-after.jpg" data-cap="After: clear garden with new deck and fence"><img src="g/steps-after-s.jpg" alt="After: clear garden with new deck and fence" loading="lazy" width="1050" height="1400" style="object-position:center 60%"></a><span class="tag aft">After</span></div></div><figcaption><strong>From the top of the steps</strong>You could hardly see the deck before. Now it runs the length of the garden.</figcaption></figure>
+<figure><div class="two"><div><a href="g/side-during.jpg" data-cap="During: side-return deck frame"><img src="g/side-during-s.jpg" alt="During: side-return deck frame" loading="lazy" width="1050" height="1400" style="object-position:center 60%"></a><span class="tag">During</span></div><div><a href="g/side-after.jpg" data-cap="After: finished side-return deck"><img src="g/side-after-s.jpg" alt="After: finished side-return deck" loading="lazy" width="1400" height="1050"></a><span class="tag aft">After</span></div></div><figcaption><strong>Side-return deck</strong>A level frame on brackets first, then the boards.</figcaption></figure>
+</div>
+<div class="gal">
+<figure><a href="g/deck-view.jpg" data-cap="New deck leading to the summer house"><img src="g/deck-view-s.jpg" alt="New deck leading to the summer house" loading="lazy" width="1400" height="1050"></a><figcaption>New deck leading to the summer house</figcaption></figure>
+<figure><a href="g/deck-planters.jpg" data-cap="New deck with raised planting beds"><img src="g/deck-planters-s.jpg" alt="New deck with raised planting beds" loading="lazy" width="1400" height="1050"></a><figcaption>New deck with raised planting beds</figcaption></figure>
+<figure><a href="g/deck-working.jpg" data-cap="Packing up on the finished deck"><img src="g/deck-working-s.jpg" alt="Packing up on the finished deck" loading="lazy" width="1400" height="1050"></a><figcaption>Packing up on the finished deck</figcaption></figure>
+<figure><a href="g/deck-summerhouse.jpg" data-cap="New deck in front of the summer house"><img src="g/deck-summerhouse-s.jpg" alt="New deck in front of the summer house" loading="lazy" width="1400" height="1050"></a><figcaption>New deck in front of the summer house</figcaption></figure>
+<figure><a href="g/deck-bed.jpg" data-cap="Timber edging around the planting"><img src="g/deck-bed-s.jpg" alt="Timber edging around the planting" loading="lazy" width="1400" height="1050"></a><figcaption>Timber edging around the planting</figcaption></figure>
+<figure><a href="g/deck-planter.jpg" data-cap="Built-in timber planter"><img src="g/deck-planter-s.jpg" alt="Built-in timber planter" loading="lazy" width="1400" height="1050"></a><figcaption>Built-in timber planter</figcaption></figure>
+<figure><a href="g/deck-corner.jpg" data-cap="Deck corner with a step"><img src="g/deck-corner-s.jpg" alt="Deck corner with a step" loading="lazy" width="1400" height="1050"></a><figcaption>Deck corner with a step</figcaption></figure>
+<figure><a href="g/deck-wash.jpg" data-cap="Washing down the finished deck"><img src="g/deck-wash-s.jpg" alt="Washing down the finished deck" loading="lazy" width="1050" height="1400" style="object-position:center 60%"></a><figcaption>Washing down the finished deck</figcaption></figure>
+<figure><a href="g/deck-night.jpg" data-cap="Side deck lit up at night"><img src="g/deck-night-s.jpg" alt="Side deck lit up at night" loading="lazy" width="1400" height="1400"></a><figcaption>Side deck lit up at night</figcaption></figure>
+</div>
+<h3 class="gh" id="balustrades">Balustrades</h3>
+<div class="gal">
+<figure><a href="g/bal-corner.jpg" data-cap="Timber balustrade turning the corner by the steps"><img src="g/bal-corner-s.jpg" alt="Timber balustrade turning the corner by the steps" loading="lazy" width="1400" height="1050"></a><figcaption>Timber balustrade turning the corner by the steps</figcaption></figure>
+<figure><a href="g/bal-patio.jpg" data-cap="Finished balustrade along a patio"><img src="g/bal-patio-s.jpg" alt="Finished balustrade along a patio" loading="lazy" width="1400" height="1050"></a><figcaption>Finished balustrade along a patio</figcaption></figure>
+<figure><a href="g/bal-front.jpg" data-cap="Balustrade around a raised patio"><img src="g/bal-front-s.jpg" alt="Balustrade around a raised patio" loading="lazy" width="1400" height="1050"></a><figcaption>Balustrade around a raised patio</figcaption></figure>
+<figure><a href="g/bal-steps.jpg" data-cap="Balustrade running down to the steps"><img src="g/bal-steps-s.jpg" alt="Balustrade running down to the steps" loading="lazy" width="1400" height="1050"></a><figcaption>Balustrade running down to the steps</figcaption></figure>
+<figure><a href="g/bal-tools.jpg" data-cap="Balustrade going in"><img src="g/bal-tools-s.jpg" alt="Balustrade going in" loading="lazy" width="1400" height="1050"></a><figcaption>Balustrade going in</figcaption></figure>
+<figure><a href="g/bal-working.jpg" data-cap="Fitting the balustrade on site"><img src="g/bal-working-s.jpg" alt="Fitting the balustrade on site" loading="lazy" width="1050" height="1400" style="object-position:center 60%"></a><figcaption>Fitting the balustrade on site</figcaption></figure>
 </div>
 </div>
 </section>
@@ -749,5 +775,7 @@ section{padding-top:88px!important;padding-bottom:88px!important}
 
 </div>
 <a href="https://wa.me/447866677419?text=Hi%2C%20I%27d%20like%20a%20free%20quote%20for%20fencing." target="_blank" rel="noopener" aria-label="Message Finchley Fencing on WhatsApp" style="position:fixed;right:18px;bottom:18px;z-index:50;display:inline-flex;align-items:center;gap:8px;padding:0 18px;min-height:52px;border-radius:26px;background:#25D366;color:#0b2e17;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,0.25)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+<dialog id="lb" aria-label="Photo"><button id="lbx" type="button">Close</button><img alt=""><p></p><button id="lbp" type="button" aria-label="Previous photo">&#8592;</button><button id="lbn" type="button" aria-label="Next photo">&#8594;</button></dialog>
+<script>(function(){var d=document.getElementById('lb');if(!d.showModal)return;var a=[].slice.call(document.querySelectorAll('#work a[data-cap]')),i=0,m=d.querySelector('img'),p=d.querySelector('p');function s(n){i=(n+a.length)%a.length;m.src=a[i].href;m.alt=p.textContent=a[i].dataset.cap}a.forEach(function(e,n){e.addEventListener('click',function(v){v.preventDefault();s(n);d.showModal()})});document.getElementById('lbx').onclick=function(){d.close()};document.getElementById('lbp').onclick=function(){s(i-1)};document.getElementById('lbn').onclick=function(){s(i+1)};d.addEventListener('keydown',function(e){if(e.key=='ArrowLeft')s(i-1);if(e.key=='ArrowRight')s(i+1)})})()</script>
 </body>
 </html>
